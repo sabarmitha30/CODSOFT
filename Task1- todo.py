@@ -2,7 +2,7 @@ def main():
     # Store tasks as dictionaries containing text and completion status
     tasks = []
 
-    print("--- Python To-Do List ---")
+    print("--- PYTHON TO-DO LIST ---")
 
     while True:
         #Task Options
